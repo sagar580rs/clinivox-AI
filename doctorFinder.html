@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nearby Doctors & Clinics - Clinivox</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="doctorFinder.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Find Nearby Doctors & Clinics</h1>
+    <div class="filter-bar" style="margin:1rem 0; display:flex; gap:1rem; align-items:center;">
+      <select id="specialty" style="padding:.5rem; border:1px solid #ccc; border-radius:4px;">
+        <option value="">All specialties</option>
+        <option value="cardiologist">Cardiologist</option>
+        <option value="dermatologist">Dermatologist</option>
+        <option value="pediatrician">Pediatrician</option>
+        <option value="orthopedic">Orthopedic</option>
+        <option value="neurologist">Neurologist</option>
+      </select>
+      <button id="filterBtn" style="padding:.5rem 1rem; background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Search</button>
+    </div>
+    <div id="map"></div>
+    <div id="results" class="results"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="doctorFinder.js"></script>
+</body>
+</html>
